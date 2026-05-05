@@ -1,0 +1,14 @@
+{
+  "name": "auth-be",
+  "version": "1.0.0",
+  "description": "Auth API with JWT + Refresh Token",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
